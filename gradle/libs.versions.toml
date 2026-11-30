@@ -14,7 +14,7 @@ jsr310 = { group = "com.fasterxml.jackson.datatype", name = "jackson-datatype-js
 liquibase-core = { group = "org.liquibase", name = "liquibase-core", version = "5.0.4" }
 postgresql = { group = "org.postgresql", name = "postgresql", version = "42.7.14" }
 zonkyEmbeddedDb = { group = "io.zonky.test", name = "embedded-database-spring-test", version = "2.8.0" }
-zonkyPostgres = { group = "io.zonky.test", name = "embedded-postgres", version = "2.2.2" }
+zonkyPostgres = { group = "io.zonky.test", name = "embedded-postgres", version = "2.2.3" }
 
 [bundles]
 spring-boot = ["starter-webmvc", "starter-data-jpa", "starter-actuator", "liquibase"]
