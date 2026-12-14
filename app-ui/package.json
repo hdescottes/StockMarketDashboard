@@ -27,7 +27,7 @@
     "cypress": "^16.5.0",
     "esbuild": "^0.28.2",
     "flag-icons": "^7.6.0",
-    "framer-motion": "^15.0.0",
+    "framer-motion": "^15.0.2",
     "http-proxy-middleware": "^4.2.2",
     "react": "^19.3.1",
     "react-apexcharts": "^2.2.1",
