@@ -35,7 +35,7 @@
     "react-intl": "^12.2.3",
     "react-pro-sidebar": "^2.0.0-alpha.1",
     "react-router-dom": "^7.18.8",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "scripts": {
     "build": "vite build",
