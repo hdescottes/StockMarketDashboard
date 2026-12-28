@@ -32,7 +32,7 @@
     "react": "^19.3.1",
     "react-apexcharts": "^2.2.1",
     "react-dom": "^19.3.1",
-    "react-intl": "^12.2.3",
+    "react-intl": "^13.0.0",
     "react-pro-sidebar": "^2.0.0-alpha.1",
     "react-router-dom": "^7.18.8",
     "typescript": "^7.1.2"
